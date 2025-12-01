@@ -93,7 +93,6 @@
 # SPDX-FileCopyrightText: 2025 Zachary Higgs <compgeek223@gmail.com>
 # SPDX-FileCopyrightText: 2025 slarticodefast <161409025+slarticodefast@users.noreply.github.com>
 #
-# SPDX-FileCopyrightText: 2025 UmbiMax <maxim1213141@gmail.com>
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: entity
@@ -141,7 +140,7 @@
       implantAction: ActionToggleLight
     - type: PointLight
       enabled: false
-      radius: 5 # Europa edit
+      radius: 2.5
       softness: 5
       mask: /Textures/Effects/LightMasks/cone.png
       autoRot: true

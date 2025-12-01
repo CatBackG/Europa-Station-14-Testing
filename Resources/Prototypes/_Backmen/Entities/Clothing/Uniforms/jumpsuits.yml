@@ -1,7 +1,7 @@
 - type: entity
   parent: [ClothingUniformBase, BaseBlueShieldContraband]
   id: BackmenClothingUniformJumpsuitBlueShield
-  name: Blueshield officer's jumpsuit
+  name: officer "Blueshield"'s jumpsuit
   description: A jumpsuit specifically for a Blueshield officer.
   components:
   - type: Sprite
@@ -12,7 +12,7 @@
 - type: entity
   parent: [ClothingUniformBase, BaseBlueShieldContraband]
   id: BackmenClothingUniformBlueShieldTurtleneck
-  name: Blueshield officer's turtleneck
+  name: officer "Blueshield"'s turtleneck
   description: A turtleneck specifically for a Blueshield officer.
   components:
   - type: Sprite

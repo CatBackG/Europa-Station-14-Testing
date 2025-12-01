@@ -8,7 +8,6 @@
 # SPDX-FileCopyrightText: 2025 Solstice <solsticeofthewinter@gmail.com>
 # SPDX-FileCopyrightText: 2025 pheenty <fedorlukin2006@gmail.com>
 #
-# SPDX-FileCopyrightText: 2025 UmbiMax <maxim1213141@gmail.com>
 # SPDX-License-Identifier: AGPL-3.0-or-later
 ## Buckshot
 
@@ -150,16 +149,15 @@
     deleteOnCollide: false
     damage:
       types:
-        Piercing: 7 # Low damage, but ensnaring / Europa edit
-        Slash: 7 # Europa edit
+        Piercing: 16 #Low damage, but ensnaring
   - type: Ensnaring
     canThrowTrigger: true
     destroyOnRemove: true
     breakoutTime: 3
-    freeTime: 1.5 # Europa edit
-    sprintSpeed: 0.5 # Europa edit
-    walkSpeed: 0.5 # Europa edit
-    staminaDamage: 30
+    freeTime: 3
+    sprintSpeed: 0.6
+    walkSpeed: 0.6
+    staminaDamage: 10
 
 - type: entity
   id: BulletSlugEMP
@@ -173,7 +171,7 @@
     - state: rubber
       color: "#009eff"
   - type: EmpOnTrigger
-    range: 1 # Europa edit
+    range: 0.2
     energyConsumption: 80
     disableDuration: 1
   - type: Ammo
@@ -227,9 +225,9 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 15 # ye-OUCH / Europa edit
+        Blunt: 20 # ye-OUCH
   - type: StaminaDamageOnCollide
-    damage: 90 # ye-OW / Europa edit
+    damage: 80 # ye-OW
 
 - type: entity
   id: BulletShotgunHeavySlugSarin

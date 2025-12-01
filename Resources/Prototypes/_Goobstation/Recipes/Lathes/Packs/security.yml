@@ -18,7 +18,6 @@
   - MagazineBoxShotgunHighCaliber
   - MagazineBoxShotgunSlugHighCaliber
   - MagazineBoxShotgunPracticeHighCaliber
-  - MagazineShotgunLeverRifleEmpty # Europa addition / BSO rework
 
 - type: latheRecipePack
   id: SecurityEquipmentStaticGoob

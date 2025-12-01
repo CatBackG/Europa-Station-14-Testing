@@ -1,6 +1,6 @@
 ent-ClothingHeadHelmetHardsuitChronolegioneer = футуристический шлем
     .desc = Шлем бойцов будущего, предназначенный для операций со временем.
-ent-ClothingHeadHelmetHardsuitBlueshield = шлем боевого костюма Синего Щита
+ent-ClothingHeadHelmetHardsuitBlueshield = шлем боевого костюма блющит
     .desc = Шлем телохранителя капитана в боевом костюме.
 ent-ClothingHeadHelmetHardsuitCybersunStealth = шлем скрытного боевого костюма Cybersun
     .desc = Шлем с фотоактивным покрытием для скрытных операций.

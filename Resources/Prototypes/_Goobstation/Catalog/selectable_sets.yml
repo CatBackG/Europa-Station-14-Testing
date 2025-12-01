@@ -382,7 +382,7 @@
     sprite: _Goobstation/Objects/Weapons/Guns/Battery/erevolver.rsi
     state: icon
   content:
-    - LockedBSOERevolver # Europa edit: BSO revork / Pistol, 1+2 lethal speedloaders and 1 disabler speedloader
+    - ClothingBeltHolsterFilledBlueshield # Pistol, 1+2 lethal speedloaders and 1 disabler speedloader
 
 - type: selectableSet
   id: BSOCQCSet
@@ -395,25 +395,21 @@
     - BSOManual
 
 - type: selectableSet
-  id: BSOChesterButtSet # Europa edit / BSO rework
-  name: selectable-set-blueshield-chester-butt-name
-  description: selectable-set-blueshield-chester-butt-description
+  id: BSOChesterSet
+  name: selectable-set-blueshield-chester-name
+  description: selectable-set-blueshield-chester-description
   sprite:
-    sprite: _Europa/Objects/Specific/constructchester.rsi
-    state: butt
+    sprite: _Goobstation/Objects/Weapons/Guns/Lever/chester.rsi
+    state: base
   content:
-  - ConstructChesterButt
-  - ChesterAmmoBox
-
-- type: selectableSet
-  id: BSOChesterBarrelSet # Europa edit / BSO rework
-  name: selectable-set-blueshield-chester-barrel-name
-  description: selectable-set-blueshield-chester-barrel-description
-  sprite:
-    sprite: _Europa/Objects/Specific/constructchester.rsi
-    state: barrel
-  content:
-  - ConstructChesterBarrel
+  # Guaranteed items
+  - WeaponLeverChester
+  - MagazineShotgunLeverRifleEmpty
+  - MagazineShotgunLeverRifleEmpty
+  - MagazineBoxShotgunHighCaliberEMP
+  - MagazineBoxShotgunHighCaliberEnsnaring
+#  tables:
+#  - ChesterRandomAmmoTable
 
 - type: selectableSet
   id: BSOSyringeSet
@@ -423,7 +419,7 @@
     sprite: _Goobstation/Objects/Weapons/Melee/blueshield_knife.rsi
     state: icon
   content:
-    - BoxBSOMedSet # Europa edit / BSO rework
+    - ClothingBeltMilitaryWebbingBSOFilled
 
 # Blueshield hardsuits
 

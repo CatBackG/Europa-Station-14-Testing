@@ -247720,7 +247720,7 @@ entities:
     - type: Transform
       pos: 44.69904,-23.599932
       parent: 2
-- proto: PaperWrittenBSOReplaseLocker # Europa edit / BSO rework
+- proto: UniqueLockerBlueshieldOfficerFilled
   entities:
   - uid: 1229
     components:

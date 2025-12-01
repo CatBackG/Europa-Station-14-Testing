@@ -51535,7 +51535,7 @@ entities:
       - Arsenal
       - Experimental
       - CivilianServices
-- proto: PaperWrittenBSOReplaseLocker # Europa edit / BSO rework
+- proto: UniqueLockerBlueshieldOfficerFilled
   entities:
   - uid: 7835
     components:

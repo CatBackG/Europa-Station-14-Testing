@@ -96,6 +96,6 @@
   parent: JobIcon
   id: JobIconBlueshield
   icon:
-    sprite: /Textures/_Backmen/Interface/Misc/job_icons.rsi # Europa edit / BSO rework
+    sprite: /Textures/_Goobstation/Interface/Misc/job_icons.rsi
     state: blueshield
   jobName: job-name-bs

@@ -124,7 +124,7 @@
     damageCoefficient: 0.75
 
 - type: entity
-  parent: [ClothingHeadBase, BaseBlueShieldContraband] # Europa edit / BSO rework
+  parent: [ClothingHeadBase, BaseCentcommContraband]
   id: ClothingHeadHatBeretBlueshield
   name: blueshield's armored beret
   description: A durable beret woven out of durathread. Provides protection, too.
@@ -158,7 +158,7 @@
     damageCoefficient: 0.75
 
 - type: entity
-  parent: [ClothingHeadBase, BaseBlueShieldContraband] # Europa edit / BSO rework
+  parent: [ClothingHeadBase, BaseCentcommContraband]
   id: ClothingHeadHatCowboyBlueshield
   name: blueshield's armored cowboy hat
   description: Sheriff's back in town, kids.
@@ -192,7 +192,7 @@
     damageCoefficient: 0.75
 
 - type: entity
-  parent: [ClothingHeadBase, BaseFoldable, BaseBlueShieldContraband] # Europa edit / BSO rework
+  parent: [ClothingHeadBase, BaseFoldable, BaseCentcommContraband]
   id: ClothingHeadHatUshankaBlueshield
   name: blueshield's armored ushanka
   description: Perfect for saving heads in Siberia, da?

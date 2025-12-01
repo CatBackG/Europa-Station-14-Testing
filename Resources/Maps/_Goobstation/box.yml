@@ -150156,7 +150156,7 @@ entities:
       materialWhiteList:
       - Cloth
       - Durathread
-- proto: PaperWrittenBSOReplaseLocker # Europa edit / BSO rework
+- proto: UniqueLockerBlueshieldOfficerFilled
   entities:
   - uid: 10539
     components:
